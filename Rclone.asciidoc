@@ -1,6 +1,17 @@
 https://rclone.org[Rclone] provides a handy `rclone mount` command which mounts Swift object storage as a FUSE filesystem.
 
-Example configuration:
+First, install `rclone`.
+
+[source,bash]
+----
+# Debian, Ubuntu, Pop!_OS
+sudo apt install rclone
+
+# Arch Linux
+sudo pacman -S rclone
+----
+
+Second, set the configuration:
 
 .~/.config/rclone/rclone.conf
 [source]
