@@ -1,0 +1,21 @@
+https://rclone.org[Rclone] provides a handy `rclone mount` command which mounts Swift object storage as a FUSE filesystem.
+
+Example configuration:
+
+.~/.config/rclone/rclone.conf
+[source]
+----
+[swift]
+type = swift
+auth_version = 1
+key = testing
+user = chris:chris1234
+auth = http://swift_service:8080/auth/v1.0
+----
+
+You can now run
+
+[source,bash]
+----
+rclone mount swift:users /tmp/swiftmount
+----
